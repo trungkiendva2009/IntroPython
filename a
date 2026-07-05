@@ -1,0 +1,11 @@
+n = int(input())
+s = 1
+t = 0
+m = 0
+while s <= n:
+    s = s*10
+    t = n/s - n//s
+    if m < t:
+        m = t
+print(t)
+    
