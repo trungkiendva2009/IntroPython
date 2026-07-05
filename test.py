@@ -9,5 +9,5 @@ for x in num[0:]:
     if x>s:
         print(x, end=" ")
     elif x<s:
-        print(x)
+        print(y)
         
