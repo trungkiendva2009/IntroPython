@@ -1,7 +1,21 @@
-b = 1
-n = int(input())
-s = 0
-while b <= n:
-    b = b + 1
-    s = s + b
-    print(s)
+def common_prefix(strs):
+    if not strs:
+        return ""
+    
+    # Find the minimum length string in the list
+    min_length = min(len(s) for s in strs)
+    
+    # Initialize the common prefix
+    common_prefix = ""
+    
+    for i in range(min_length):
+        # Take the character from the first string as a reference
+        char = strs[0][i]
+        
+        # Check if this character is present at the same position in all strings
+        if all(s[i] == char for s in strs):
+            common_prefix += char
+        else:
+            break
+            
+    return common_prefix
