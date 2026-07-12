@@ -2,15 +2,15 @@ def common_prefix(strs):
     if not strs:
         return ""
     
-    # Find the shortest string (prefix can't be longer than this)
+   
     min_len = min(len(s) for s in strs)
     
     prefix = ""
     for i in range(min_len):
-        # Take the character from the first string
+        
         char = strs[0][i]
         
-        # Check if this character matches in all strings
+        
         if all(s[i] == char for s in strs):
             prefix += char
         else:
@@ -18,6 +18,5 @@ def common_prefix(strs):
     
     return prefix
 
-# Example usage
 strs = ["flower", "flow", "flight"]
-print(common_prefix(strs))  # Output: "fl"
+print(common_prefix(strs))  
